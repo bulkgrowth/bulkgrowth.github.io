@@ -12,3 +12,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://bulkgrowth.github.io/sitemap.xml
+Sitemap: https://bulkgrowth.github.io/sitemap-pages.xml
