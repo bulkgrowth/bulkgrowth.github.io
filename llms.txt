@@ -57,3 +57,10 @@
 - [How we work](https://bulkgrowth.github.io/how-we-work/): How Bulk Growth works: audit, tracking, strategy, launch, weekly optimisation and scaling, led by senior media buyer Mohamed Elmlegey.
 - [FAQ](https://bulkgrowth.github.io/faq/): Answers to common questions about working with Bulk Growth: pricing, contracts, ad spend, tracking, platforms and timelines.
 - [Contact](https://bulkgrowth.github.io/contact/): Contact Bulk Growth on WhatsApp or send your details through the form. We reply with first ideas for your ads.
+
+## Arabic pages (صفحات بالعربي)
+- [وكالة تسويق رقمي وإعلانات ممولة](https://bulkgrowth.github.io/ar/)
+- [إدارة إعلانات فيسبوك وانستجرام](https://bulkgrowth.github.io/ar/meta-ads/)
+- [إعلانات جوجل](https://bulkgrowth.github.io/ar/google-ads/)
+- [إعلانات تيك توك وسناب شات](https://bulkgrowth.github.io/ar/tiktok-snapchat-ads/)
+- [تسويق العيادات والمراكز الطبية](https://bulkgrowth.github.io/ar/clinics/)
